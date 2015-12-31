@@ -1,1 +1,1 @@
-Welcome to the fstl wiki!
+* [Installing on linux](https://github.com/mkeeter/fstl/wiki/Installing-on-Linux)
